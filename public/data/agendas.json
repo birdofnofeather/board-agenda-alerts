@@ -1,4 +1,100 @@
 {
+ "operations|2026-12-09": {
+  "cluster": "operations",
+  "date": "2026-12-09",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1222556_12.09.26Agenda.pdf",
+  "label": "Agenda",
+  "pages": 9,
+  "meeting_time": "2:00 p.m. – 4:00 p.m.",
+  "teams_link": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_MjRjNDc1ZjktYzE1Yi00OTUwLTk1MWItYTkwOGY0NWMwYWRh%40thread.v2/0?context=%7b%22Tid%22%3a%2207597248-ea38-451b-8abe-a638eddbac81%22%2c%22Oid%22%3a%2240ca618e-aa72-44c0-88c4-357a28c45ffb%22%7d",
+  "is_cancelled": false,
+  "motion_section_found": true,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-04T22:37:32+00:00",
+  "processed_at": "2026-12-04T22:37:32+00:00",
+  "parser_version": 1,
+  "history": []
+ },
+ "health_mental_health|2026-12-09": {
+  "cluster": "health_mental_health",
+  "date": "2026-12-09",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1222586_FinalAgenda12.09.2026.pdf",
+  "label": "Meeting Cancelled",
+  "pages": 1,
+  "meeting_time": "11:30 a.m. – 1:30 p.m.",
+  "teams_link": null,
+  "is_cancelled": true,
+  "motion_section_found": false,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-04T22:37:22+00:00",
+  "processed_at": "2026-12-04T22:37:22+00:00",
+  "parser_version": 1,
+  "history": []
+ },
+ "family_social_services|2026-12-09": {
+  "cluster": "family_social_services",
+  "date": "2026-12-09",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1222585_12-09-26Family_SocialServicesAgendaReviewMeetingMaterials.pdf",
+  "label": "Agenda",
+  "pages": 66,
+  "meeting_time": "1:30PM",
+  "teams_link": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODhkYzAyYTItNmZjYS00NTFkLTkwODctYzc3MjU1MWM0MDkx%40thread.v2/0?context=%7b%22Tid%22%3a%2207597248-ea38-451b-8abe-a638eddbac81%22%2c%22Oid%22%3a%227c751d30-f427-4459-8b7e-5502e0cc4fd3%22%7d",
+  "is_cancelled": false,
+  "motion_section_found": true,
+  "motions": [
+   {
+    "item_number": "III.a",
+    "title": "SD5: Accepting the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant for the Veterans Crisis Intercept Program.",
+    "summary": "Authorizes the Department of Military and Veterans Affairs to accept a $750,000 federal VA suicide prevention grant, with no local match, to run the Veterans Crisis Intercept Program from September 30, 2026, to September 30, 2027. Under the program, officers and 911 dispatchers refer veterans to peer follow-up and services. MVA may also seek and accept future funding.",
+    "summary_source": "ai",
+    "backup_page": 3,
+    "text_hash": "389f3a6babbd140e",
+    "backup_text": "AGN. NO.__________ \nMOTION BY SUPERVISOR KATHRYN BARGER \nJanuary 12, 2027 \nACCEPTING THE STAFF SERGEANT PARKER GORDON FOX SUICIDE \nPREVENTION GRANT FOR THE VETERANS CRISIS INTERCEPT PROGRAM \n \n \n \n \n \n \nMOTION \n \nDURAZO  \n_______________________________ \n \nHORVATH  \n_______________________________ \n \nHAHN \n \n_______________________________ \n \nBARGER  \n_______________________________ \n \nMITCHELL  \n_______________________________ \nThe Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program (SSG Fox \nSPGP) (Assistance Listing Number 64.005) is a U.S. Department of Veterans Affairs (VA) \nadministered grant that supports suicide prevention services in community settings. The \ngrant honors Staff Sergeant Parker Gordon Fox, a 25-year-old Army sniper instructor who \ndied by suicide in 2020. The grant is innovative in that it recognizes that veterans may \ncome into contact with public safety, health, housing, or other community systems without \nbeing connected to VA care.  \n \nLos Angeles County has a broad network of locally funded veteran-serving resources, \nincluding the services at the Department of Military and Veterans Affairs (MVA), Sheriff’s \nDepartment Veterans Mental Evaluation Team, the Veteran Peer Access Network, and \nother special initiatives. The challenge is connecting veterans to resources when they are \nfirst encountered by law enforcement or when a call is made to a 911 dispatcher. Without \na consistent way to identify a veteran, make a referral, and follow up, an opportunity to \nconnect that veteran to support is missed. \n \nThrough a Veterans Crisis Intercept Program (VCIP) it can be designed to close that gap. \nParticipating officers and dispatch staff will be able to identify veterans during public \nsafety contacts and submit a referral through a mobile application. Then peers will follow \nup, assess the veteran’s needs, and help connect them to VA, County, and community \nservices. For veterans experiencing behavioral health or suicide-related crises in the \nSheriff’s Department service area, VCIP will also support a coordinated deputy and peer \nresponse using the County’s crisis-stabilization resources. \n \n-MORE - \n \n \n \n \n \n\nMOTION BY SUPERVISOR KATHRYN BARGER \nJanuary 12, 2027 \nPage 2 \n \n \n \nThis work complements the Board’s investment in understanding veteran suicide through \nthe Veteran Suicide Review Team (VSRT). On May 21, 2024, the Board extended the \nVSRT pilot for one year and directed MVA, the Departments of Mental Health and Public \nHealth, and the Medical Examiner to continue developing a coordinated process for \nreviewing veteran suicide deaths which has had 26 case reviews. Those reviews help the \nCounty examine how County and partner systems interact with veterans before their \ndeaths. VCIP addresses an earlier point in that continuum by creating a practical route \nfrom public-safety contact to peer engagement and services. \n \nMVA, in partnership with the Los Angeles County Sheriff’s Department and other \npartners, applied for and received a $750,000 SSG Fox SPGP award, with no matching \nrequirement. The award will support VCIP from September 30, 2026, through September \n30, 2027. Accepting the award will allow the County to put this coordinated identification, \nreferral, and follow-up pathway into operation and evaluate whether it improves veterans’ \nconnection to appropriate support.  \n  \nI THEREFORE MOVE that the Board of Supervisors: \n1. Delegate authority to the Director of the Department of Military and Veterans \nAffairs (MVA), or designee, as an agent of the County, to accept and execute the \nU.S. Department of Veterans Affairs grant agreement for the SSG Fox SPGP, for \n$750,000, with no matching requirement, to implement the Veterans Crisis \nIntercept Program for the grant performance period of September 30, 2026, \nthrough September 30, 2027. \n \n2. Delegate authority to the Director of MVA, or designee, to execute and submit all \ndocuments required to administer the SSG Fox SPGP award, including \napplications, agreements, modifications, extensions, expenditure reports, final \nreports, and payment requests. \n \n3. Delegate authority to the Director of MVA, or designee, to execute and amend as \nnecessary any agreements needed, upon approval as to form by County Counsel, \nto carry out the SSG Fox SPGP award requirements and implement the VCIP, \nwaiving the requirements of Board Policy 5.100. \n \n4. Delegate authority to the Director of MVA, or designee, to apply to the VA for future \nfunding to continue or expand the VCIP, if such funding becomes available, and to \nexecute and submit related applications, assurances, certifications, and any other \nrequired documents. \n \n-MORE- \n\nMOTION BY SUPERVISOR KATHRYN BARGER \nJanuary 12, 2027 \nPage 3 \n \n \n \n5. Delegate authority to the Director of MVA, or designee, to accept future U.S. \nDepartment of Veterans Affairs grant awards for the VCIP, if awarded, and to \nexecute and submit all grant documents required to administer the grant awards, \nincluding related agreements, modifications, extensions, expenditure reports, final \nreports, and payment requests. \n \n6. Approve an appropriation adjustment to increase MVA’s appropriation by \n$750,000, fully offset with grant revenue from the SSG Fox SPGP. \n  \n#          #          # \n \nKB:tt\n \n \n"
+   }
+  ],
+  "check": {
+   "status": "agree",
+   "ai_count": 1,
+   "ai_titles": [
+    "SD5: Accepting the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant for the Veterans Crisis Intercept Program."
+   ]
+  },
+  "first_seen": "2026-12-04T22:37:28+00:00",
+  "processed_at": "2026-12-04T22:37:28+00:00",
+  "parser_version": 1,
+  "history": []
+ },
+ "community_services|2026-12-09": {
+  "cluster": "community_services",
+  "date": "2026-12-09",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1222583_12.09.2026CommunityServicesClusterMeeting.pdf",
+  "label": "Agenda",
+  "pages": 108,
+  "meeting_time": "12:00 p.m. – 1:00 p.m",
+  "teams_link": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_NTQ0ZDYwOGMtNWY1Yy00Yzg0LWE5MGQtMjE2OGU0Y2FkYjZk%40thread.v2/0?context=%7b%22Tid%22%3a%2207597248-ea38-451b-8abe-a638eddbac81%22%2c%22Oid%22%3a%2271032d91-179e-4c70-a08a-4f289944f163%22%7d",
+  "is_cancelled": false,
+  "motion_section_found": true,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-04T22:37:30+00:00",
+  "processed_at": "2026-12-04T22:37:30+00:00",
+  "parser_version": 1,
+  "history": []
+ },
  "operations|2026-12-02": {
   "cluster": "operations",
   "date": "2026-12-02",
