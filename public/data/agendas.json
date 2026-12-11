@@ -1,4 +1,25 @@
 {
+ "operations|2026-12-16": {
+  "cluster": "operations",
+  "date": "2026-12-16",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1222905_12.16.26Agenda.pdf",
+  "label": "Agenda",
+  "pages": 170,
+  "meeting_time": "2:00 p.m. – 4:00 p.m.",
+  "teams_link": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_MjRjNDc1ZjktYzE1Yi00OTUwLTk1MWItYTkwOGY0NWMwYWRh%40thread.v2/0?context=%7b%22Tid%22%3a%2207597248-ea38-451b-8abe-a638eddbac81%22%2c%22Oid%22%3a%2240ca618e-aa72-44c0-88c4-357a28c45ffb%22%7d",
+  "is_cancelled": false,
+  "motion_section_found": true,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-11T07:41:27+00:00",
+  "processed_at": "2026-12-11T07:41:27+00:00",
+  "parser_version": 1,
+  "history": []
+ },
  "operations|2026-12-09": {
   "cluster": "operations",
   "date": "2026-12-09",
