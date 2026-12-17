@@ -1,4 +1,67 @@
 {
+ "community_services|2026-12-30": {
+  "cluster": "community_services",
+  "date": "2026-12-30",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1223276_AGENDA-12.30.2026CANCELLATIONNOTICE.pdf",
+  "label": "MEETING CANCELLED",
+  "pages": 1,
+  "meeting_time": null,
+  "teams_link": null,
+  "is_cancelled": true,
+  "motion_section_found": false,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-17T19:48:51+00:00",
+  "processed_at": "2026-12-17T19:48:51+00:00",
+  "parser_version": 1,
+  "history": []
+ },
+ "operations|2026-12-23": {
+  "cluster": "operations",
+  "date": "2026-12-23",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1223297_12.23.26CANCELEDAgenda.pdf",
+  "label": "Cancelled",
+  "pages": 1,
+  "meeting_time": "2:00 p.m. – 4:00 p.m.",
+  "teams_link": null,
+  "is_cancelled": true,
+  "motion_section_found": false,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-17T19:48:48+00:00",
+  "processed_at": "2026-12-17T19:48:48+00:00",
+  "parser_version": 1,
+  "history": []
+ },
+ "community_services|2026-12-23": {
+  "cluster": "community_services",
+  "date": "2026-12-23",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1223275_AGENDA-12.23.2026CANCELLATIONNOTICE.pdf",
+  "label": "Agenda",
+  "pages": 1,
+  "meeting_time": null,
+  "teams_link": null,
+  "is_cancelled": true,
+  "motion_section_found": false,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-17T19:48:49+00:00",
+  "processed_at": "2026-12-17T19:48:49+00:00",
+  "parser_version": 1,
+  "history": []
+ },
  "operations|2026-12-16": {
   "cluster": "operations",
   "date": "2026-12-16",
