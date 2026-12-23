@@ -1,4 +1,46 @@
 {
+ "operations|2026-12-30": {
+  "cluster": "operations",
+  "date": "2026-12-30",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1223804_12.30.26CANCELEDAgenda.pdf",
+  "label": "Cancelled",
+  "pages": 1,
+  "meeting_time": "2:00 p.m. – 4:00 p.m.",
+  "teams_link": null,
+  "is_cancelled": true,
+  "motion_section_found": false,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-23T20:46:36+00:00",
+  "processed_at": "2026-12-23T20:46:36+00:00",
+  "parser_version": 1,
+  "history": []
+ },
+ "health_mental_health|2026-12-30": {
+  "cluster": "health_mental_health",
+  "date": "2026-12-30",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1223853_FinalAgenda12.30.2026.pdf",
+  "label": "Meeting Cancelled",
+  "pages": 1,
+  "meeting_time": "11:30 a.m. – 1:30 p.m.",
+  "teams_link": null,
+  "is_cancelled": true,
+  "motion_section_found": false,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-23T20:46:34+00:00",
+  "processed_at": "2026-12-23T20:46:34+00:00",
+  "parser_version": 1,
+  "history": []
+ },
  "community_services|2026-12-30": {
   "cluster": "community_services",
   "date": "2026-12-30",
