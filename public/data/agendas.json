@@ -41,6 +41,27 @@
   "parser_version": 1,
   "history": []
  },
+ "family_social_services|2026-12-30": {
+  "cluster": "family_social_services",
+  "date": "2026-12-30",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1223924_12-30-26Family_SocialServicesAgendaReviewMeeting.pdf",
+  "label": "Meeting Canceled",
+  "pages": 2,
+  "meeting_time": "1:30PM",
+  "teams_link": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODhkYzAyYTItNmZjYS00NTFkLTkwODctYzc3MjU1MWM0MDkx%40thread.v2/0?context=%7b%22Tid%22%3a%2207597248-ea38-451b-8abe-a638eddbac81%22%2c%22Oid%22%3a%227c751d30-f427-4459-8b7e-5502e0cc4fd3%22%7d",
+  "is_cancelled": true,
+  "motion_section_found": false,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-24T20:43:06+00:00",
+  "processed_at": "2026-12-24T20:43:06+00:00",
+  "parser_version": 1,
+  "history": []
+ },
  "community_services|2026-12-30": {
   "cluster": "community_services",
   "date": "2026-12-30",
