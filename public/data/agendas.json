@@ -32,6 +32,60 @@
   "parser_version": 1,
   "history": []
  },
+ "health_mental_health|2027-01-06": {
+  "cluster": "health_mental_health",
+  "date": "2027-01-06",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1224505_FinalAgenda01.06.2027.pdf",
+  "label": "Revised",
+  "pages": 2,
+  "meeting_time": "11:45 a.m. – 1:30 p.m.",
+  "teams_link": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODEyYjlhNDEtYzkyNC00MThjLTg5ZDYtNGQwZGVhYzcwY2Q5%40thread.v2/0?context=%7b%22Tid%22%3a%2207597248-ea38-451b-8abe-a638eddbac81%22%2c%22Oid%22%3a%22443d5823-d8a3-4258-97bf-cbedfe8eee61%22%7d",
+  "is_cancelled": false,
+  "motion_section_found": false,
+  "motions": [],
+  "check": {
+   "status": "agree",
+   "ai_count": 0,
+   "ai_titles": []
+  },
+  "first_seen": "2026-12-31T21:27:07+00:00",
+  "processed_at": "2026-12-31T21:27:07+00:00",
+  "parser_version": 1,
+  "history": []
+ },
+ "family_social_services|2027-01-06": {
+  "cluster": "family_social_services",
+  "date": "2027-01-06",
+  "url": "https://file.lacounty.gov/SDSInter/clusteragendas/1224220_01-06-2027FamilySocialServicesClusterMeetingMaterials.pdf",
+  "label": "Agenda",
+  "pages": 12,
+  "meeting_time": "1:30PM",
+  "teams_link": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODhkYzAyYTItNmZjYS00NTFkLTkwODctYzc3MjU1MWM0MDkx%40thread.v2/0?context=%7b%22Tid%22%3a%2207597248-ea38-451b-8abe-a638eddbac81%22%2c%22Oid%22%3a%227c751d30-f427-4459-8b7e-5502e0cc4fd3%22%7d",
+  "is_cancelled": false,
+  "motion_section_found": true,
+  "motions": [
+   {
+    "item_number": "III.a",
+    "title": "SD3/SD2: Proclaiming January 25-31, 2027, as Tax Credit Awareness Week in Los Angeles County.",
+    "summary": "Proclaims January 25–31, 2027, as Tax Credit Awareness Week and directs the CEO and Consumer and Business Affairs to run outreach with Claim Your Cash LA partners. It also directs them to build tax credit referrals into County services and expand free tax preparation. A report is due within 30 days after October 15, 2027.",
+    "summary_source": "ai",
+    "backup_page": 3,
+    "text_hash": "458957f061d9ddac",
+    "backup_text": " \n \nMOTION \n \n \n \nDURAZO \n  _________________________ \n \nHORVATH \n  _________________________ \n \nHAHN \n _________________________ \n \nBARGER \n _________________________ \n \nMITCHELL \n  _________________________ \n \nAGN. NO. _____ \nMOTION BY SUPERVISORS LINDSEY P. HORVATH  \nJanuary 12, 2027 \nAND HOLLY J. MITCHELL                                    \nProclaiming January 25-31, 2027, as Tax Credit Awareness Week in Los Angeles \nCounty \n \nLos Angeles County residents continue to face significant economic challenges, \nincluding the rising costs of housing, food, childcare, transportation, healthcare, and other \nnecessities. For many working families, refundable federal and state tax credits provide \na critical source of income that can help households meet basic needs, reduce financial \nhardship, and build greater financial stability. \nEach year, more than $500 million in federal and state tax credits go unclaimed by \neligible Los Angeles County residents, leaving resources on the table that could otherwise \nsupport working families, strengthen local communities, and stimulate local economic \nactivity. These tax credits, including the Earned Income Tax Credit (EITC), California \nEarned Income Tax Credit (CalEITC), Young Child Tax Credit, and Foster Youth Tax \nCredit (FYTC), are among the most effective tools available to help low- and moderate-\nincome households increase disposable income and improve economic well-being1. \n \n1 https://www.ppic.org/publication/understanding-the-reach-of-the-california-earned-income-tax-credit/  \n\nLos Angeles County has one of the nation's largest refundable tax credit \necosystems. During the 2025 tax filing season, County residents filed more than 898,000 \nCalEITC claims, nearly 100,000 Young Child Tax Credit claims, and more than 1,300 \nFYTC claims. Collectively, increasing participation in tax credit programs by just 10 \npercent could generate approximately 100,000 additional tax credit claims and an \nestimated $50 million in additional federal and state tax benefits annually for Los Angeles \nCounty households. \nThrough Claim Your Cash LA (CYCLA), Los Angeles County has established a \nstrong partnership between the County's Chief Executive Office’s Poverty Alleviation \nInitiative (PAI), the Department of Consumer and Business Affairs (DCBA), and the Free \nTax Prep LA Initiative to increase tax credit uptake and expand access to free tax \npreparation services. Working alongside a network of trusted community-based \norganizations, educational institutions, philanthropic partners, and Volunteer Income Tax \nAssistance (VITA) providers, CYCLA coordinates countywide outreach, education, \nvolunteer recruitment, and free tax preparation services to ensure eligible residents can \nclaim the tax credits and refunds they have earned. \nThis public-private-community partnership has helped build one of the largest tax \ncredit outreach and free tax preparation networks in the nation. Through CYCLA, County \ndepartments and community-based organizations work together to reach historically \nunderserved communities, including low-income working families, current and former \nfoster youth, immigrant and mixed-status households, residents with limited English \nproficiency, and communities with historically low tax filing rates. By leveraging the \nexpertise, cultural competency, and trusted relationships of local organizations, CYCLA \n\nextends the County's ability to connect residents with financial resources that support \neconomic stability and opportunity. Targeted outreach to current and former foster youth \ncan increase awareness and utilization of the FYTC, which provides an important source \nof financial support to eligible young people who may otherwise be unaware of the credit \nor how to access it. \nCYCLA relies on community engagement and volunteerism to maximize its impact \nand help families access valuable tax credits. Trained volunteers serve as tax preparers, \ngreeters, interpreters, outreach ambassadors, and site coordinators at VITA locations \nthroughout the County, helping ensure that residents can access free, high-quality tax \nfiling assistance. Expanding public awareness of volunteer opportunities and free tax \npreparation resources is essential to reaching more eligible residents and increasing \nparticipation in tax credit programs. Leveraging existing County service delivery systems \nand public institutions to connect residents with tax credit information and free tax \npreparation resources can further expand CYCLA's reach, particularly among residents \nwho may not otherwise be reached through traditional outreach campaigns. \nAt a time when many Los Angeles County households continue to face economic \nuncertainty and affordability challenges, increasing awareness and utilization of tax \ncredits, before individuals and families begin to file their 2026 income taxes, represents \na significant opportunity to bring millions of dollars back into local communities, support \nfamily financial well-being, and strengthen local economies. \nWE, THEREFORE, MOVE that the Board of Supervisors: \n1. Proclaim January 25 through January 31, 2027, as \"Tax Credit Awareness Week\" \nthroughout Los Angeles County. \n\n2. Direct the Chief Executive Office (CEO) and the Department of Consumer and \nBusiness Affairs (DCBA) to partner with Claim Your Cash LA (CYCLA) community-\nbased partners, to conduct and promote Tax Credit Awareness Week through \ncoordinated outreach, public awareness campaigns, volunteer recruitment efforts, \nresource-sharing, and tax credit education activities throughout the 2027 tax filing \nseason. This should include distributing outreach toolkits with multilingual \neducational materials, information on eligibility for federal and state tax credits, key \nfiling deadlines, and resources for accessing free tax preparation services. \nAdditionally, through outreach encourage:  \na. County departments, cities through the Pledge for Shared Prosperity2, \neducational institutions, employers, labor organizations, chambers of \ncommerce, financial institutions, nonprofit organizations, philanthropic \npartners, and community-based organizations to participate in Tax Credit \nAwareness Week by promoting tax credit eligibility, free tax preparation \nservices, and volunteer opportunities through their networks and \ncommunication channels; \nb. Eligible Los Angeles County residents to utilize free tax preparation services \noffered through Volunteer Income Tax Assistance (VITA) sites and other \ntrusted providers to determine their eligibility for federal and state tax credits \nand claim the benefits available to them, with targeted outreach to \ncommunities with historically low tax filing rates and populations that may \nface additional barriers to accessing tax credits, including current and \n \n2 https://ceo.lacounty.gov/poverty-pledge/  \n\nformer foster youth, immigrant and mixed-status households, residents with \nlimited English proficiency, and low-income working families; \nc. Residents, students, tax professionals, retirees, and other community \nmembers to support Tax Credit Awareness Week by volunteering with VITA \nprograms and CYCLA partner organizations as tax preparers, greeters, \ninterpreters, outreach ambassadors, and in other support roles that expand \naccess to free tax preparation services. \n3. Direct CEO and DCBA, in coordination with the Departments of Public Social \nServices (DPSS), Child and Family Services (DCFS), Economic Opportunity \n(DEO), Library, Parks and Recreation, and all relevant County departments, to:  \na. Incorporate tax credit education and referrals to free tax preparation \nservices into existing resident-facing programs and service delivery \nsystems, including DPSS offices and benefits-related interactions, DCFS \nfoster youth, DEO Youth@Work participants and America’s Job Centers of \nCalifornia (AJCCs), County Libraries, and Park and Recreation programs; \nand \nb. Identify opportunities to expand the geographic reach, accessibility, and \ncapacity of free tax preparation services throughout Los Angeles County, \nincluding opportunities to co-locate VITA sites at County facilities and \naddress gaps in service availability, language access, and volunteer \ncapacity in underserved communities. This should include leveraging \nexisting County programs, facilities, and service delivery networks to \nconnect eligible residents with tax credit education and free tax preparation \n\nservices, particularly current and former foster youth and other populations \nthat may face barriers to accessing these resources. \n4. Direct CEO and DCBA to report back to the Board within 30 days following October \n15, 2027, the extended tax filing deadline, on the outcomes of Tax Credit \nAwareness Week and related CYCLA outreach efforts, including the number and \ngeographic distribution of outreach activities, volunteer recruitment and \nparticipation, utilization of free tax preparation services, and available data on tax \ncredit claims and estimated benefits secured by Los Angeles County residents. \nThe report should also identify opportunities to strengthen countywide outreach \nand increase tax credit participation in future filing seasons. \n#          #          # \nLPH:sph \n \n \n \n \n"
+   }
+  ],
+  "check": {
+   "status": "agree",
+   "ai_count": 1,
+   "ai_titles": [
+    "SD3/SD2: Proclaiming January 25-31, 2027, as Tax Credit Awareness Week in Los Angeles County."
+   ]
+  },
+  "first_seen": "2026-12-31T21:27:11+00:00",
+  "processed_at": "2026-12-31T21:27:11+00:00",
+  "parser_version": 1,
+  "history": []
+ },
  "community_services|2027-01-06": {
   "cluster": "community_services",
   "date": "2027-01-06",
